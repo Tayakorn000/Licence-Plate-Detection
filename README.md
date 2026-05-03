@@ -1,6 +1,6 @@
 # 🚗 Licence Plate Detection & ALPR System
 
-Real-time Automatic License Plate Recognition (ALPR) system with red light violation detection, built with YOLOv8 and OpenCV. Developed for KMITL PCC.
+Real-time Automatic License Plate Recognition (ALPR) system with red light violation detection, built with Ultralytics YOLO and OpenCV. Developed for KMITL PCC.
 
 ## Features
 
@@ -12,10 +12,6 @@ Real-time Automatic License Plate Recognition (ALPR) system with red light viola
 - ⚡ Multi-GPU support — NVIDIA (CUDA), AMD (DirectML), CPU
 - 🕐 NTP time synchronization for accurate timestamps
 - 📦 NCNN model export for edge deployment (Raspberry Pi)
-
-## Preview
-
-> Main ALPR interface with real-time bounding boxes, detection history, and image preview panel.
 
 ## Requirements
 
@@ -64,7 +60,7 @@ python test.py
 ```bash
 python train_nvdia.py
 ```
-Runs a 2-phase tournament training pipeline — audition rounds → championship training — then exports to NCNN format.
+Runs a 2-phase tournament training pipeline — audition rounds → championship training — exports to NCNN format for edge deployment for edge deployment.
 
 ## Project Structure
 
@@ -73,7 +69,7 @@ Runs a 2-phase tournament training pipeline — audition rounds → championship
 ├── red_light_detector.py    # Traffic violation detection system
 ├── test.py                  # Validation script (Raspberry Pi optimized)
 ├── train_nvdia.py           # NVIDIA GPU model training pipeline
-├── yolo26n.pt               # Pre-trained YOLOv8 Nano weights
+├── yolo26n.pt               # Custom YOLO base weights
 ├── requirements_main.txt    # CPU dependencies
 ├── requirements_nvidia.txt  # NVIDIA CUDA 12.6 dependencies
 ├── requirements_amd.txt     # AMD DirectML dependencies
@@ -85,7 +81,7 @@ Runs a 2-phase tournament training pipeline — audition rounds → championship
 
 | Component | Library |
 |-----------|---------|
-| Object Detection | YOLOv8 (Ultralytics) |
+| Object Detection | Ultralytics YOLO |
 | Computer Vision | OpenCV |
 | Deep Learning | PyTorch |
 | GUI | Tkinter |
