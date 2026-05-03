@@ -90,4 +90,4 @@ Runs a 2-phase tournament training pipeline — audition rounds → championship
 
 ## License
 
-MIT
+KMITL+KMUTT Student
